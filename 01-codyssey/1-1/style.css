@@ -1,0 +1,100 @@
+
+/* 전체 페이지 기본 설정 */
+body {
+    background-color: #e8eee9;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* 상단 영역 */
+header {
+    background-color: white;
+    padding: 20px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* 상단 제목 */
+header h1 {
+    color: #527568;
+    font-size: 24px;
+    margin: 0;
+}
+
+/* 메뉴 영역 */
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+/* 메뉴 링크 */
+nav a {
+    color: #333333;
+    text-decoration: none;
+}
+
+/* 메인 영역 */
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* 각 콘텐츠 영역 */
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+}
+
+/* 콘텐츠 제목 */
+section h2 {
+    color: #527568;
+}
+
+/* 하단 영역 */
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #777777;
+}
+
+/* 모바일 화면 디자인 */
+@media (max-width: 600px) {
+
+    /* 상단 영역 */
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 20px;
+    }
+
+    /* 메뉴 영역 */
+    nav {
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    /* 메인 영역 */
+    main {
+        margin: 24px auto;
+        padding: 0 16px;
+    }
+
+    /* 콘텐츠 카드 */
+    section {
+        padding: 22px;
+        margin-bottom: 16px;
+    }
+
+    /* 상단 제목 */
+    header h1 {
+        font-size: 22px;
+    }
+
+}
