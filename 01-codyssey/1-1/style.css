@@ -98,3 +98,13 @@ footer {
     }
 
 }
+
+/* 작품 카드 마우스 효과 */
+.work-card {
+    transition: all 0.3s ease;
+}
+
+.work-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
