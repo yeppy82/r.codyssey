@@ -108,3 +108,175 @@ footer {
     transform: scale(1.03);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
+/* 작품 사진 크기 조정 */
+.work-card img {
+    width: 40%;
+    height:300px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 0 0 20px auto;
+    border-radius: 10px;
+}
+/* 문의하기 영역 */
+#contact {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #f5f5f5;
+    border-radius: 12px;
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#contact-form input,
+#contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#contact-form textarea {
+    min-height: 120px;
+}
+
+#contact-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #647d75;
+    color: white;
+    cursor: pointer;
+}
+/* 다크모드 */
+body.dark-mode {
+    background-color: #222;
+    color: #f5f5f5;
+}
+
+body.dark-mode header,
+body.dark-mode section,
+body.dark-mode footer {
+    background-color: #333;
+    color: #f5f5f5;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background-color: #444;
+    color: white;
+    border-color: #777;
+}
+
+body.dark-mode #contact {
+    background-color: #333;
+}
+repos.forEach(function(repo) {
+
+    const repoItem = document.createElement("div");
+
+    repoItem.className = "repo-card";
+
+    repoItem.innerHTML = `
+        <h4>
+            <a href="${repo.html_url}" target="_blank">
+                ${repo.name}
+            </a>
+        </h4>
+
+        <p>${repo.description || "프로젝트 설명이 없습니다."}</p>
+
+        <small>
+            ⭐ ${repo.stargazers_count}
+            | 언어: ${repo.language || "미지정"}
+        </small>
+    `;
+
+    repoList.appendChild(repoItem);
+
+});
+/* 전체 화면 크기 조정 */
+* {
+    box-sizing: border-box;
+}
+
+/* 모바일 화면 */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header,
+    section,
+    footer {
+        width: 100%;
+        padding: 20px;
+        margin: 12px 0;
+    }
+
+    .work-card img {
+        width: 100%;
+        max-width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    #contact {
+        width: 100%;
+        padding: 20px;
+    }
+
+    #github {
+        width: 100%;
+    }
+
+    .repo-card {
+        width: 100%;
+    }
+}
+/* 모바일 화면 가로 넘침 방지 */
+@media (max-width: 600px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    header,
+    section,
+    footer,
+    #contact,
+    #github {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    #contact-form,
+    #contact-form input,
+    #contact-form textarea,
+    #contact-form button {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .repo-card {
+        width: 100%;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+        box-sizing: border-box;
+    }
+
+    .repo-card a {
+        overflow-wrap: anywhere;
+    }
+}

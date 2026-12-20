@@ -18,6 +18,7 @@
             <a href="#work">작업물</a>
             <a href="#contact">연락처</a>
         </nav>
+        <button id="dark-mode-button">🌙 다크모드</button>  
     </header>
 
     <main>
@@ -32,6 +33,7 @@
         </section>
 
         <section id="work" class="work-card">
+            <img src="images/my-work.jpg" alt="직접 제작한 큐레이션 작품">
             <h2>나의 작업물</h2>
             <p>제가 만든 작품과 프로젝트를 소개합니다.</p>
             <p id="work-message">작품 영역에 마우스를 올려보세요.</p>
@@ -51,7 +53,45 @@
         </section>
 
     </main>
+    <section id="contact">
+        <!-- GitHub 정보 영역 -->
+    <section id="github">
+        <h2>나의 GitHub 활동</h2>
 
+        <div id="github-info">
+            GitHub 정보를 불러오는 중입니다.
+        </div>
+</section>
+    <h2>문의하기</h2>
+
+    <form id="contact-form">
+
+        <label for="name">이름</label>
+        <input
+            type="text"
+            id="name"
+            placeholder="이름을 입력하세요"
+        >
+
+        <label for="email">이메일</label>
+        <input
+            type="email"
+            id="email"
+            placeholder="이메일을 입력하세요"
+        >
+
+        <label for="message">문의 내용</label>
+        <textarea
+            id="message"
+            placeholder="문의 내용을 입력하세요"
+        ></textarea>
+
+        <button type="submit">문의 보내기</button>
+
+        <p id="form-result"></p>
+
+    </form>
+</section>
     <footer>
         <p>나의 포트폴리오</p>
     </footer>
