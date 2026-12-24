@@ -53,21 +53,20 @@ countText.textContent = count;
         workMessage.textContent = "작품 영역에 마우스를 올려보세요.";
     });
     // 문의하기 폼 유효성 검사
-const contactForm = document.querySelector("#contact-form");
-
+    const contactForm = document.querySelector("#contact-form");
+    const nameInput = document.querySelector("#name");
+    const formResult = document.querySelector("#form-result");
 contactForm.addEventListener("submit", function(event) {
 
     // 페이지가 새로고침되는 것을 방지
     event.preventDefault();
-
+    
     // 입력한 내용 가져오기
-    const name = document.querySelector("#name").value.trim();
+    const name = nameInput.value.trim();2
     const email = document.querySelector("#email").value.trim();
     const message = document.querySelector("#message").value.trim();
 
-    const formResult = document.querySelector("#form-result");
-
-    // 이름 검사
+       // 이름 검사
     if (name === "") {
         formResult.textContent = "이름을 입력해 주세요.";
         return;
